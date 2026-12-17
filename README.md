@@ -3,6 +3,15 @@
 **안 쓰는 안드로이드 폰을 가족 사진 서버로.**
 집에 둔 폰 한 대에 아이들 사진을 넣어 두면, 따로 사시는 할머니·할아버지도 휴대폰·태블릿·TV에서 주소 하나로 바로 볼 수 있습니다.
 
+---
+
+- [설치 파일 다운로드](https://github.com/yapyap05/mobile-media-server/releases/tag/v1.1.0)
+   - 다운로드 화면의 media-server-package.zip 를 다운로드 받아 주세요
+- [설치 가이드](docs/manual/설치-가이드.md)
+- [사용 가이드](docs/manual/사용-가이드.md)
+
+---
+
 ![버전](https://img.shields.io/badge/version-1.1.0-blue) ![라이선스](https://img.shields.io/badge/license-MIT-green) ![플랫폼](https://img.shields.io/badge/server-Android%20%2B%20Termux-orange)
 
 | 로그인 | 사진 보기 | 관리 |
