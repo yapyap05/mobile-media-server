@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 390" font-family="Consolas, D2Coding, Malgun Gothic, monospace">
+  <rect width="560" height="390" rx="12" fill="#111827"/>
+  <text x="20" y="34" font-size="13" fill="#4ade80">[7/8] Cloudflare 터널 연결   ✔ 터널 연결됨</text>
+  <text x="20" y="56" font-size="13" fill="#4ade80">[8/8] 바깥 주소 확인         ✔ 밖에서 접속됨</text>
+  <text x="20" y="90" font-size="13" fill="#e5e7eb">========================================</text>
+  <text x="20" y="110" font-size="13" fill="#ffffff" font-weight="700"> 우리집 사진첩 v1.1.0 설치 완료</text>
+  <text x="20" y="130" font-size="13" fill="#e5e7eb">========================================</text>
+  <text x="20" y="154" font-size="13" fill="#e5e7eb"> 밖에서 접속   <tspan fill="#facc15">https://photo.example.com</tspan></text>
+  <text x="20" y="174" font-size="13" fill="#9ca3af">               (밖에서 접속됨)</text>
+  <text x="20" y="196" font-size="13" fill="#e5e7eb"> 같은 Wi-Fi    http://192.168.0.23:3055</text>
+  <text x="20" y="218" font-size="13" fill="#e5e7eb"> 이 폰에서     http://localhost:3055</text>
+  <text x="20" y="240" font-size="13" fill="#e5e7eb"> 사진 폴더     /sdcard/Pictures/아이들 (사진·동영상 1234개)</text>
+  <text x="20" y="262" font-size="13" fill="#e5e7eb"> 사진첩 서비스 <tspan fill="#4ade80">실행 중</tspan></text>
+  <text x="20" y="284" font-size="13" fill="#e5e7eb"> 터널 서비스   <tspan fill="#4ade80">실행 중</tspan></text>
+  <text x="20" y="306" font-size="13" fill="#e5e7eb"> 재부팅 후     잠금을 한 번 풀면 자동 시작</text>
+  <text x="20" y="330" font-size="13" fill="#e5e7eb">========================================</text>
+  <rect x="20" y="344" width="520" height="34" rx="8" fill="#1f2937"/>
+  <text x="34" y="366" font-size="12" fill="#facc15">노란 주소를 가족에게 알려 주세요. 이 화면은 ~/media-server-install-result.txt 에도 저장됩니다.</text>
+</svg>
